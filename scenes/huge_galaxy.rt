@@ -1,0 +1,63 @@
+A 0.08 255,255,255
+C 0,5,-28 0,-0.12,1 55
+
+L -18,16,-18 0.55 255,220,200
+L  18,12,-10 0.40 190,220,255
+L  0,18,18   0.35 200,255,235
+
+pl 0,-3,0 0,1,0 255,255,255 0.9,5,120,1,0
+
+sp 0,0,10 6.5 255,255,255 imgs/earthmap1k.xpm imgs/earthbump1k.xpm
+sp 9,2,16 2.3 255,255,255 imgs/moonmap1k.xpm imgs/moonbump1k.xpm
+sp -10,3,18 3.5 255,255,255 imgs/marsmap1k.xpm imgs/marsbump1k.xpm
+sp 12,4,26 7.5 255,255,255 imgs/jupitermap.xpm
+sp -16,4,28 6.0 255,255,255 imgs/saturnmap.xpm
+sp 0,10,40 9.0 255,255,255 imgs/sunmap.xpm
+
+sp -18,-1,8 2.0 255,255,255 imgs/mercurymap.xpm imgs/mercurybump.xpm
+sp -12,-1,8 2.1 255,255,255 imgs/venusmap.xpm imgs/venusbump.xpm
+sp -6,-1,8 2.2 255,255,255 imgs/moonmap1k.xpm imgs/moonbump1k.xpm
+sp 6,-1,8 2.2 255,255,255 imgs/marsmap1k.xpm imgs/marsbump1k.xpm
+sp 12,-1,8 2.4 255,255,255 imgs/uranusmap.xpm
+sp 18,-1,8 2.4 255,255,255 imgs/neptunemap.xpm
+
+sp -18,-1,14 2.0 255,255,255 imgs/plutomap1k.xpm imgs/plutobump1k.xpm
+sp -12,-1,14 2.2 255,255,255 imgs/earthmap1k.xpm imgs/earthbump1k.xpm
+sp -6,-1,14 2.1 255,255,255 imgs/jupitermap.xpm
+sp 6,-1,14 2.0 255,255,255 imgs/mercurymap.xpm imgs/mercurybump.xpm
+sp 12,-1,14 2.2 255,255,255 imgs/venusmap.xpm imgs/venusbump.xpm
+sp 18,-1,14 2.1 255,255,255 imgs/saturnmap.xpm
+
+sp -18,-1,20 2.2 255,255,255 imgs/marsmap1k.xpm imgs/marsbump1k.xpm
+sp -12,-1,20 2.1 255,255,255 imgs/moonmap1k.xpm imgs/moonbump1k.xpm
+sp -6,-1,20 2.0 255,255,255 imgs/uranusmap.xpm
+sp 6,-1,20 2.1 255,255,255 imgs/neptunemap.xpm
+sp 12,-1,20 2.2 255,255,255 imgs/plutomap1k.xpm imgs/plutobump1k.xpm
+sp 18,-1,20 2.0 255,255,255 imgs/jupitermap.xpm
+
+sp -18,-1,26 2.1 255,255,255 imgs/venusmap.xpm imgs/venusbump.xpm
+sp -12,-1,26 2.0 255,255,255 imgs/mercurymap.xpm imgs/mercurybump.xpm
+sp -6,-1,26 2.2 255,255,255 imgs/earthmap1k.xpm imgs/earthbump1k.xpm
+sp 6,-1,26 2.3 255,255,255 imgs/saturnmap.xpm
+sp 12,-1,26 2.1 255,255,255 imgs/moonmap1k.xpm imgs/moonbump1k.xpm
+sp 18,-1,26 2.0 255,255,255 imgs/marsmap1k.xpm imgs/marsbump1k.xpm
+
+sp -18,-1,32 2.0 255,255,255 imgs/neptunemap.xpm
+sp -12,-1,32 2.1 255,255,255 imgs/uranusmap.xpm
+sp -6,-1,32 2.0 255,255,255 imgs/jupitermap.xpm
+sp 6,-1,32 2.0 255,255,255 imgs/venusmap.xpm imgs/venusbump.xpm
+sp 12,-1,32 2.1 255,255,255 imgs/mercurymap.xpm imgs/mercurybump.xpm
+sp 18,-1,32 2.0 255,255,255 imgs/plutomap1k.xpm imgs/plutobump1k.xpm
+
+cy -22,-3,6 0,1,0 1.2 10 120,120,120 0.9,5,80,0,0
+cy 22,-3,6 0,1,0 1.2 10 120,120,120 0.9,5,80,0,0
+cy -22,-3,18 0,1,0 1.2 10 120,120,120 0.9,5,80,0,0
+cy 22,-3,18 0,1,0 1.2 10 120,120,120 0.9,5,80,0,0
+cy -22,-3,30 0,1,0 1.2 10 120,120,120 0.9,5,80,0,0
+cy 22,-3,30 0,1,0 1.2 10 120,120,120 0.9,5,80,0,0
+
+cn -10,-3,44 0,1,0 10 0.25 80,80,90 0.9,5,80,0,0
+cn 0,-3,44 0,1,0 12 0.22 90,80,80 0.9,5,80,0,0
+cn 10,-3,44 0,1,0 10 0.25 80,90,80 0.9,5,80,0,0
+cn -6,-3,52 0,1,0 14 0.20 70,70,85 0.9,5,80,0,0
+cn 6,-3,52 0,1,0 14 0.20 85,70,70 0.9,5,80,0,0

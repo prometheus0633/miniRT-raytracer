@@ -1,0 +1,12 @@
+A 0.15 255,255,255
+C 0,2,-35 -0,-0.12,1 60
+
+L -8,8,-8 0.5 255,255,255
+
+
+sp 0,0,0 4 255,255,255 imgs/earthmap1k.xpm imgs/earthbump1k.xpm
+sp -3,1,2 1.4 255,255,255 imgs/moonmap1k.xpm imgs/moonbump1k.xpm
+
+sp 25,1,2 15 255,255,255 0.9,5,120,0,1 imgs/venusmap.xpm imgs/venusbump.xpm
+
+pl 0,-4,0 0,1,0 255,255,255 0.1,0.6,200,0,0 
